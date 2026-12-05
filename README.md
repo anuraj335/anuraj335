@@ -8,6 +8,10 @@
   <a href="https://www.linkedin.com/in/anuraj-mahur-ba297a299/">LinkedIn</a>
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" />
+</p>
+
 ## About Me
 
 - 🎓 B.Tech student in Cybersecurity at Dayananda Sagar University (2023–2027)
