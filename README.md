@@ -32,6 +32,6 @@
 - **Cyber Security Student** - Vaishnav Technologies · Nov 2024–Jan 2025
 
 ## Connect
-
+-<script src="https://tryhackme.com/badge/t/b4ff5cf2b91894e37bc2289ad7859754c438051e58535526bbaed7d17a9293e37679db2f223f667fe63b466e1c8b1551?theme=dark"></script>
 - [LinkedIn](https://www.linkedin.com/in/anuraj-mahur-ba297a299/)
 - GitHub: [@anuraj335](https://github.com/anuraj335)
