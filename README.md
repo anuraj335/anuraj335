@@ -39,3 +39,5 @@
 
 - [LinkedIn](https://www.linkedin.com/in/anuraj-mahur-ba297a299/)
 - GitHub: [@anuraj335](https://github.com/anuraj335)
+- tryhackme: https://tryhackme.com/p/Anuraj10?utm_campaign=social_share&utm_medium=social&utm_content=profile&cardVersion=2fecc9957666&utm_source=copy&share_date=2026-12-29&shareCode=99dd51f62018
+- 
