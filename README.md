@@ -8,9 +8,7 @@
   <a href="https://www.linkedin.com/in/anuraj-mahur-ba297a299/">LinkedIn</a>
 </p>
 
-<p align="center">
-<script src="https://tryhackme.com/badge/t/2743cbbc6bf06267a38da3711febddfb71cf6f3164d1c1c22b340b3678d4c0fd89e132c1789d724c4fc2af50befdfb5d?theme=dark"></script></p>
-
+<script src="https://tryhackme.com/badge/t/2743cbbc6bf06267a38da3711febddfb71cf6f3164d1c1c22b340b3678d4c0fd89e132c1789d724c4fc2af50befdfb5d?theme=dark"></script>
 ## About Me
 
 - 🎓 B.Tech student in Cybersecurity at Dayananda Sagar University (2023–2027)
